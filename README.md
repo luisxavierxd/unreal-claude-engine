@@ -8,6 +8,23 @@ Salió de un proyecto real: el exterior de un portafolio (un valle escondido con
 lluvias de oro alrededor de un lago), hecho de punta a punta por un agente hablando con el editor.
 Todo lo que falló en el camino está documentado con su causa y su arreglo.
 
+## Instalación en Claude Code
+
+```bash
+/plugin marketplace add luisxavierxd/unreal-claude-engine
+/plugin install unreal-claude-engine
+```
+
+La skill se activa sola cuando le pides a Claude algo de Unreal: construir una escena, instalar
+assets de Fab, sembrar follaje o renderizar. Antes del primer uso prepara el proyecto de Unreal
+como dice `references/setup.md` (plugins, servidor MCP en el puerto 8100 y Python remoto).
+
+Para otros agentes, o para leer y adaptar los scripts:
+
+```bash
+git clone https://github.com/luisxavierxd/unreal-claude-engine.git
+```
+
 Es una skill de **conocimiento**: su valor está en `SKILL.md`, `references/`, los scripts de
 `scripts/` y la cadena completa de ejemplo en `examples/hidden-valley/`.
 
@@ -40,18 +57,6 @@ Es una skill de **conocimiento**: su valor está en `SKILL.md`, `references/`, l
 Unreal Engine 5.8 (plugins ModelContextProtocol, PythonScriptPlugin, MovieRenderPipeline, PCG, Fab),
 Python 3.10+ con `numpy`, `Pillow` y `OpenEXR` para los scripts externos, Blender 3.6+ para generar
 terreno. Probado en Windows 10 con una RTX 3060 de 12 GB.
-
-## Instalación
-
-```bash
-git clone https://github.com/luisxavierxd/unreal-claude-engine.git
-```
-
-## Como plugin de Claude Code:
-```bash
-/plugin marketplace add luisxavierxd/unreal-claude-engine
-/plugin install unreal-claude-engine
-```
 
 ## Licencia
 
