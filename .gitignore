@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+.claude/settings*.json
+CLAUDE.md
+AGENTS.md

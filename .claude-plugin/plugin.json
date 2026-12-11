@@ -1,0 +1,10 @@
+{
+  "name": "unreal-claude-engine",
+  "description": "Drive Unreal Engine 5.8 from an AI agent: Unreal MCP + remote Python, Fab/Megascans by script, generated terrain, Single Layer Water, PCG foliage, Megaplants/Nanite trees, lighting/exposure, and final frames (Movie Render Queue out of process or editor HighResShot), with a symptom-to-fix troubleshooting table.",
+  "version": "0.1.0",
+  "author": { "name": "Luis Xavier García Pimentel Ascencio" },
+  "license": "MIT",
+  "homepage": "https://github.com/luisxavierxd/unreal-claude-engine",
+  "keywords": ["unreal", "ue5", "mcp", "python", "fab", "megascans", "pcg", "nanite", "lumen", "movie-render-queue", "terrain", "foliage"],
+  "skills": "./.claude/skills/"
+}

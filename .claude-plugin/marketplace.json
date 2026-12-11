@@ -1,0 +1,10 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "unreal-claude-engine",
+  "version": "1.0.0",
+  "description": "Skill unreal-claude-engine: build and render Unreal Engine 5.8 scenes from an AI agent.",
+  "owner": { "name": "Luis Xavier García Pimentel Ascencio" },
+  "plugins": [
+    { "name": "unreal-claude-engine", "source": "./", "description": "Unreal 5.8 scene building and rendering driven by an agent: MCP, remote Python, Fab, PCG, Nanite foliage, water, MRQ.", "category": "development" }
+  ]
+}
