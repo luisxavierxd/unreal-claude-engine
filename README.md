@@ -47,8 +47,11 @@ terreno. Probado en Windows 10 con una RTX 3060 de 12 GB.
 git clone https://github.com/luisxavierxd/unreal-claude-engine.git
 ```
 
-Como plugin de Claude Code: `/plugin marketplace add luisxavierxd/unreal-claude-engine` y luego
-`/plugin install unreal-claude-engine`.
+## Como plugin de Claude Code:
+```bash
+/plugin marketplace add luisxavierxd/unreal-claude-engine`
+/plugin install unreal-claude-engine
+```
 
 ## Licencia
 
