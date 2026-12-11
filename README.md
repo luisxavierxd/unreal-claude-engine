@@ -49,7 +49,7 @@ git clone https://github.com/luisxavierxd/unreal-claude-engine.git
 
 ## Como plugin de Claude Code:
 ```bash
-/plugin marketplace add luisxavierxd/unreal-claude-engine`
+/plugin marketplace add luisxavierxd/unreal-claude-engine
 /plugin install unreal-claude-engine
 ```
 
